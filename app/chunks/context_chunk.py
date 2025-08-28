@@ -1,1 +1,0 @@
-#configuracion de chunks sobre 

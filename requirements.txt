@@ -1,1 +1,21 @@
 #requirements.txt
+
+# Dependencias del proyecto Kai Bot API
+# Para instalar todas las dependencias:
+# pip install -r requirements.txt
+
+fastapi
+uvicorn
+pydantic
+google-generativeai
+websockets
+python-dotenv
+langchain
+langchain-community
+langgraph
+sentence-transformers
+qdrant-client
+pymupdf
+sqlalchemy
+pymysql
+cryptography
